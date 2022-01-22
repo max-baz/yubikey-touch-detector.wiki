@@ -9,4 +9,6 @@ format-foreground = #ffffff
 format-background = #ff0000
 ```
 
-For this to work, you need a correct `ncat` binary (`nmap` package on Arch). Alternatively, try using `nc -U` command (`openbsd-netcat` package on Arch).
+For this to work, you need a correct `ncat` binary (`nmap` package on Arch). 
+
+Alternatively, try using `nc -U` command (and installing `openbsd-netcat` package on Arch).
