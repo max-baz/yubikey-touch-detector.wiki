@@ -1,4 +1,4 @@
-This will be a quick example of how we can wire up yubikey-touch-detector to AwesomeWM widgets. First we set up a watcher that will emit when a touch is expected and a widget that subscribes to that event and changes it's color when a touch is expected. The sky is the limit with Awesome widgets and hopefully this is a good starting point in your dotfiles.
+This will be a quick example of how we can wire up yubikey-touch-detector to AwesomeWM widgets. First we set up a watcher that will emit when a touch is expected and a widget that subscribes and changes its color on the events. The sky is the limit with Awesome widgets and hopefully this is a good starting point in your dotfiles.
 
 First create the watcher that will emit the signals along with the event and context of the event.
 ```
