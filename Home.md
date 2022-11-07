@@ -7,3 +7,4 @@
 - [xfce4-panel](https://docs.xfce.org/xfce/xfce4-panel/start) can display an indicator via [xfce4-yubikey-touch-detector-plugin](https://github.com/invidian/xfce4-yubikey-touch-detector-plugin).
 - [AwesomeWM](https://awesomewm.org/) can display an indicator via widgets, [like so](AwesomeWM).
 - [i3wm](https://i3wm.org/) can display alerts via. [i3-nagbar](i3wm's-i3-nagbar).
+- [qtile](http://www.qtile.org/) can display alerts via built-in widget, [like so](qtile).
