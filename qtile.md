@@ -1,0 +1,3 @@
+qtile has a [built-in widget](http://docs.qtile.org/en/stable/manual/ref/widgets.html#notify) to display messages provided by libnotify in it's statusbar. After adding this widget to your config and  starting yubikey-touch-detector with `--libnotify` flag, it should work out of the box.
+
+**Warning**: you need to have qtile's version which includes [this commit](https://github.com/qtile/qtile/commit/f2be8fe837827f75498a765a05d5bc808a166321) - it wasn't in the official release at the time this page was created. All releases newer than 0.22.1 should include this fix.
