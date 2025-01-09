@@ -1,6 +1,6 @@
 # Which UI components are already integrated with this app?
 
-- [waybar](https://github.com/Alexays/Waybar) can display an indicator via custom [yubikey](https://github.com/maximbaz/dotfiles/blob/master/.local/bin/waybar-yubikey) module.
+- [waybar](https://github.com/Alexays/Waybar) can display an indicator via custom [yubikey](https://github.com/maximbaz/dotfiles/blob/main/modules/linux/bin/waybar-yubikey) module.
 - [py3status](https://github.com/ultrabug/py3status) can display an indicator via [yubikey](https://github.com/ultrabug/py3status/blob/master/py3status/modules/yubikey.py) module.
 - [barista](https://github.com/soumya92/barista) can display an indicator via [yubikey](https://github.com/soumya92/barista/blob/master/samples/yubikey/yubikey.go) module.
 - [polybar](https://github.com/polybar/polybar) can be made to display an indicator via `polybar-msg`, [like so](Polybar).
